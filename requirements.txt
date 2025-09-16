@@ -1,0 +1,4 @@
+# No external dependencies required - uses built-in Python modules only
+# sqlite3 - built-in
+# csv - built-in
+# datetime - built-in
